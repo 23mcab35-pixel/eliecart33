@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Products</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<div class="logo">EliteCart</div>
+<nav>
+<a href="index.html">Home</a>
+<a href="cart.html">Cart</a>
+</nav>
+</header>
+
+<section class="products-section">
+<h1>All Products</h1>
+
+<input type="text" id="search" placeholder="Search Products...">
+
+<div class="products-grid">
+
+<div class="product-card">
+<img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff">
+<h3>Nike Air Max</h3>
+<p>$120</p>
+<button onclick="addToCart('Nike Air Max',120)">Add To Cart</button>
+</div>
+
+<div class="product-card">
+<img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9">
+<h3>iPhone 15</h3>
+<p>$999</p>
+<button onclick="addToCart('iPhone 15',999)">Add To Cart</button>
+</div>
+
+<div class="product-card">
+<img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30">
+<h3>Luxury Watch</h3>
+<p>$450</p>
+<button onclick="addToCart('Luxury Watch',450)">Add To Cart</button>
+</div>
+
+<div class="product-card">
+<img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b">
+<h3>Premium Jacket</h3>
+<p>$220</p>
+<button onclick="addToCart('Premium Jacket',220)">Add To Cart</button>
+</div>
+
+<div class="product-card">
+<img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e">
+<h3>Headphones</h3>
+<p>$180</p>
+<button onclick="addToCart('Headphones',180)">Add To Cart</button>
+</div>
+
+<div class="product-card">
+<img src="https://images.unsplash.com/photo-1491553895911-0055eca6402d">
+<h3>Running Shoes</h3>
+<p>$140</p>
+<button onclick="addToCart('Running Shoes',140)">Add To Cart</button>
+</div>
+
+</div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
